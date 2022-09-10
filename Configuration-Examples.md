@@ -7,6 +7,13 @@ Copy this into your `~/.local/share/actions-for-nautilus/config.json` file, afte
 
 ```
 , {
+        "type": "command",
+        "label": "Compare",
+        "command_line": "meld %F",
+        "min_items": 2,
+        "max_items": 2,
+        "filetypes": ["standard"]
+    }, {
         "type": "menu",
         "label": "Compare...",
         "actions": [{
@@ -15,13 +22,6 @@ Copy this into your `~/.local/share/actions-for-nautilus/config.json` file, afte
             "command_line": "echo -n %f > /tmp/${USER}-a4n-compare-later.txt",
             "use_shell": true,
             "max_items": 1,
-            "filetypes": ["standard"]
-        }, {
-            "type": "command",
-            "label": "Compare",
-            "command_line": "meld %F",
-            "min_items": 2,
-            "max_items": 2,
             "filetypes": ["standard"]
         }, {
             "type": "command",

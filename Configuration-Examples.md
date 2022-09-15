@@ -1,3 +1,14 @@
+# How to install these examples
+
+You can add these examples to your configuration by:
+
+* Opening the configurator
+* Opening the embedded JSON source editor (the `JSON` button in the top button row)
+* Copying the JSON source from the desired example (all of it!)
+* Pasting that into the top-level `actions` JSON array in the configurator source editor, after the last existing action
+* Clicking on the source editor's `Save` button
+* Clicking on the configurator's `Save` button
+
 # An advanced example
 Another missing feature from at least POP OS is the old feature of being able to execute the `meld` comparison tool on a multi-select, or being able to save off a single selection and compare to it later.
 
@@ -32,15 +43,6 @@ A4N to the rescue again! And this _really_ shows off the "no script required" fe
     }
 
 ```
-
-You can add this to your configuration by:
-
-* Opening the configurator
-* Opening the embedded JSON source editor (the `JSON` button in the top button row)
-* Copying the above JSON source (all of it!)
-* Pasting that into the top-level `actions` JSON array in the configurator source editor, after the last existing action
-* Clicking on the source editor's `Save` button
-* Clicking on the configurator's `Save` button
 
 _Note_ obviously you must install the `meld` comparison tool for this to work as-is - but, of course, you can adapt it to your preferred UI comparison tool - e.g. `xxdiff`.
 

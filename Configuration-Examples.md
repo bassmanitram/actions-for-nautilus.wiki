@@ -65,6 +65,6 @@ _Note_ obviously you must install the `meld` comparison tool for this to work as
 		"standard"
 	]
 }
+```
 
 Works with MTS files (Sony) and MOV files (Canon ?) which have H264 codec. Compression is ~ 10x. The `exiftool` command copies the tag of the recorded time stamp.
-```

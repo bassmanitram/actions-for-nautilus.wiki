@@ -4,4 +4,4 @@ Yes, the extension is for a niche use case, but for me, it is one I came to rely
 
 So, I hope enjoy using the extension. Don't hesitate to report to me problems or suggestions (or even PRs!) - I am committed to getting the highest quality functionality out there for all use.
 
-Currently, this wiki "only" presents [configuration examples](../Configuration-Examples), but it can expand to other uses if you want it to! Please just contact me if you have suggestions!
+Currently, this wiki "only" presents [configuration examples](../wiki/Configuration-Examples), but it can expand to other uses if you want it to! Please just contact me if you have suggestions!

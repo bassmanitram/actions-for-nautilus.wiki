@@ -46,3 +46,25 @@ A4N to the rescue again! And this _really_ shows off the "no script required" fe
 
 _Note_ obviously you must install the `meld` comparison tool for this to work as-is - but, of course, you can adapt it to your preferred UI comparison tool - e.g. `xxdiff`.
 
+# Compressing Video Files Generated From a Camera
+
+(Contributed by [@biokomiker](https://github.com/biokomiker))
+
+```
+,{
+	"type": "command",
+	"label": "encode video with H.265",
+	"command_line": "ffmpeg -y -hide_banner -i %b -vf yadif -c:v hevc %w.mp4 ; exiftool -ee -overwrite_original_in_place -tagsFromFile %b %w.mp4",
+	"cwd": "%d",
+	"use_shell": true,
+	"mimetypes": [
+		"video/*"
+	],
+	"filetypes": [
+		"!directory",
+		"standard"
+	]
+}
+
+Works with MTS files (Sony) and MOV files (Canon ?) which have H264 codec. Compression is ~ 10x. The `exiftool` command copies the tag of the recorded time stamp.
+```

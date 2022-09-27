@@ -9,6 +9,25 @@ You can add these examples to your configuration by:
 * Clicking on the source editor's `Save` button
 * Clicking on the configurator's `Save` button
 
+# A less annoying New Document action
+Would it REALLY be so hard to prompt for the file name of the **New Document** when you use the Files built-in menu item for that??? And how many times have you forgotten to hit F2 to do the rename (especially if you came from a previous version of Nautilus where they _did_ prompt for the name)?
+
+Well, here-goes (albeit without the "template" feature, but that would actually be pretty easy to add too):
+
+```
+  , {
+        "type": "command",
+        "label": "New Document...",
+        "command_line": "FN=$(zenity --entry --text \"Enter file name\"  --width 300) && touch ${FN}",
+        "cwd": "%f",
+        "use_shell": true,
+        "max_items": 1,
+        "filetypes": [
+            "directory"
+        ]
+    }
+```
+
 # An advanced example
 Another missing feature from at least POP OS is the old feature of being able to execute the `meld` comparison tool on a multi-select, or being able to save off a single selection and compare to it later.
 

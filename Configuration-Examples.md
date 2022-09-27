@@ -65,7 +65,7 @@ A4N to the rescue again! And this _really_ shows off the "no script required" fe
 
 _Note_ obviously you must install the `meld` comparison tool for this to work as-is - but, of course, you can adapt it to your preferred UI comparison tool - e.g. `xxdiff`.
 
-# Compressing Video Files Generated From a Camera
+# Compressing video files generated from a camera
 
 (Contributed by [@biokomiker](https://github.com/biokomiker))
 

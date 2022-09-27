@@ -87,3 +87,20 @@ _Note_ obviously you must install the `meld` comparison tool for this to work as
 ```
 
 Works with MTS files (Sony) and MOV files (Canon ?) which have H264 codec. Compression is ~ 10x. The `exiftool` command copies the tag of the recorded time stamp.
+
+# Restoring one-to-many files and folders via **deja-dup**
+
+(Contributed by [@biokomiker](https://github.com/biokomiker))
+
+```
+, {
+    "type": "command",
+    "label": "restore previous version",
+    "command_line": "deja-dup --restore %F",
+    "mimetypes": [],
+    "filetypes": [
+        "file",
+        "directory"
+    ]
+}
+```

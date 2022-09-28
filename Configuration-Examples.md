@@ -104,3 +104,26 @@ Works with MTS files (Sony) and MOV files (Canon ?) which have H264 codec. Compr
     ]
 }
 ```
+
+# Quickly view a document
+
+* Go to its folder
+* Open a terminal
+* `cat` the document
+
+(or open it in an editor of course).
+
+But I prefer this:
+
+```
+  , {
+        "type": "command",
+        "label": "Cat Document",
+        "command_line": "zenity --text-info --width 600 --height 600 \"--filename=%f\" \"--title=%f\" \"--font=Courier New\" --no-wrap",
+        "use_shell": true,
+        "max_items": 1,
+        "filetypes": [
+            "file"
+        ]
+    }
+```

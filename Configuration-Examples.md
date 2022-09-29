@@ -22,11 +22,13 @@ Well, here-goes (albeit without the "template" feature, but that would actually 
         "cwd": "%f",
         "use_shell": true,
         "max_items": 1,
+        "permissions": "read-write",
         "filetypes": [
             "directory"
         ]
     }
 ```
+(note that support for the `permissions` property has not yet been released).
 
 # An advanced example
 Another missing feature from at least POP OS is the old feature of being able to execute the `meld` comparison tool on a multi-select, or being able to save off a single selection and compare to it later.

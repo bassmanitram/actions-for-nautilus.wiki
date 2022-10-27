@@ -117,7 +117,7 @@ Works with MTS files (Sony) and MOV files (Canon ?) which have H264 codec. Compr
 But I prefer this:
 
 ```
-  , {
+  ,{
         "type": "command",
         "label": "Cat Document",
         "command_line": "zenity --text-info --width 600 --height 600 \"--filename=%f\" \"--title=%f\" \"--font=Courier New\" --no-wrap",
@@ -125,6 +125,24 @@ But I prefer this:
         "max_items": 1,
         "filetypes": [
             "file"
+        ]
+    }
+```
+
+# Open a terminal as root in a specific folder
+
+A shortcut through **Open as Administrator** followed by **Open in Terminal**:
+
+```
+    ,{
+        "type": "command",
+        "label": "Terminal as root",
+        "command_line": "pkexec env DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY gnome-terminal -t \"ROOT: %f\" \"--working-directory=%f\"",
+        "cwd": "%f",
+        "use_shell": true,
+        "max_items": 1,
+        "filetypes": [
+            "directory"
         ]
     }
 ```

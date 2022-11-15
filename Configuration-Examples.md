@@ -147,7 +147,7 @@ A shortcut through **Open as Administrator** followed by **Open in Terminal**:
     }
 ```
 
-# A Menu Of Hash Sums for Files
+# A menu of hash sums for files
 
 ```
     ,{

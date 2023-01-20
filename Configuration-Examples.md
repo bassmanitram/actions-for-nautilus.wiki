@@ -84,7 +84,7 @@ You just want to know if two files differ or match - particularly binary files? 
 }
 ```
 
-To compare to a previously selected file (as with `meld` in the previous example), add this block to the `Compare...` submenu of the previous example:
+To compare to a previously selected file (as with `meld` in the previous example), add this action to those of the `Compare...` submenu in the previous example:
 
 ```
 ,{

@@ -29,7 +29,7 @@ Well, here goes (albeit without the "template" feature, but that would actually 
     }
 ```
 
-# An advanced example
+# File comparison
 Another missing feature from at least POP OS is the old ability to execute the `meld` comparison tool on a multi-select, or save off a single selection and compare to it later.
 
 A4N to the rescue again! And this _really_ shows off the "no script required" features of the extension:
@@ -65,6 +65,39 @@ A4N to the rescue again! And this _really_ shows off the "no script required" fe
 ```
 
 _Note_ obviously you must install the `meld` comparison tool for this to work as-is - but, of course, you can adapt it to your preferred UI comparison tool - e.g. `xxdiff`.
+
+# _Quick_ file comparison
+
+You just want to know if two files differ or match - particularly binary files? Use `cmp`:
+
+```
+,{
+    "type": "command",
+    "label": "Quick compare",
+    "command_line": "TEXT=\"%B\"; RSLT=\"DIFFER\"; cmp -s %F && RSLT=\"MATCH\"; zenity --info --text \"${TEXT}\\n${RSLT}\" --title \"quick compare files\"",
+    "use_shell": true,
+    "min_items": 2,
+    "max_items": 2,
+    "filetypes": [
+        "file"
+    ]
+}
+```
+
+To compare to a previously selected file (as with `meld` in the previous example), add this block to the `Compare...` submenu of the previous example:
+
+```
+,{
+    "type": "command",
+    "label": "Quick compare to previous",
+    "command_line": "if [ -e /tmp/${USER}-a4n-compare-later.txt ]; then FILE=\"$(cat /tmp/${USER}-a4n-compare-later.txt)\"; TEXT=\"%f ${FILE}\"; RSLT=\"DIFFER\"; cmp -s \"%f\" \"${FILE}\" && RSLT=\"MATCH\"; zenity --info --text \"${TEXT}\\n${RSLT}\" --title \"Quick compare files\"; else zenity --title \"Cannot compare\" --error --text \"No previously saved selection\"; fi ",
+    "use_shell": true,
+    "max_items": 1,
+    "filetypes": [
+        "file"
+    ]
+}
+```
 
 # Compressing video files generated from a camera
 

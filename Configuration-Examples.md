@@ -212,3 +212,19 @@ A shortcut through **Open as Administrator** followed by **Open in Terminal**:
 ```
 
 Obviously, you need the hash summing commands to be installed, but add as many as you need!
+
+# Open in VSCode
+The name says it all! Thanks to @Lukas-Schillinger for the contribution:
+
+```
+    , {
+        "type": "command",
+        "label": "Open in VS Code",
+        "command_line": "code --new-window %f",
+        "filetypes": [
+            "directory", 
+            "file"
+        ]
+    }
+```
+```

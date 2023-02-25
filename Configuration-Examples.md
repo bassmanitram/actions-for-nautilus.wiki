@@ -214,7 +214,8 @@ A shortcut through **Open as Administrator** followed by **Open in Terminal**:
 Obviously, you need the hash summing commands to be installed, but add as many as you need!
 
 # Open in VSCode
-The name says it all! Thanks to @Lukas-Schillinger for the contribution:
+The name says it all! Thanks to @Lukas-Schillinger for the contribution, according to whom,
+looking at [google search for adding "Open in VS Code" to the context menu](https://www.google.com/search?q=Add+open+with+vscode+to+context+menu+in+Ubuntu&sourceid=chrome&ie=UTF-8), this is a fairly sought after feature!
 
 ```
     , {

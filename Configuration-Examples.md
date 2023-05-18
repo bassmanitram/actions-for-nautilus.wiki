@@ -248,3 +248,26 @@ So here's how to use it as a Gnome Files action:
         ]
     }
 ```
+
+# View a file from a zip archive in a terminal-bound tool
+Using [jless](https://jless.io/releases.html) again, but this time to examine the data file in a [SongBook Pro](https://songbook-pro.com/) archive.
+
+A little background: this archive is a zip file containing two files. The one we are interested in is named `dataFile.txt`. Essentially this file contains a pure JSON object - except that it _also_ has a first line that gives version info, outside of the JSON structure. So we want to extract the JSON object (everything after the first line) and view it in `jless` ... in a terminal.
+
+The pipeline is a little complex, but this shows how you make `gnome-terminal` execute its command string as a shell pipeline:
+
+```
+    , {
+        "type": "command",
+        "label": "View with jless",
+        "command_line": "gnome-terminal -- sh -c 'unzip -p \"%f\" dataFile.txt | tail -n +2 | jless'",
+        "min_items": 1,
+        "max_items": 1,
+        "mimetypes": [
+            "application/zip"
+        ],
+        "path_patterns": [
+            "*.sbp"
+        ]
+    }
+```

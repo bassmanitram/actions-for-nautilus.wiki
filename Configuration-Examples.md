@@ -228,4 +228,23 @@ looking at [google search for adding "Open in VS Code" to the context menu](http
         ]
     }
 ```
+
+# View with jless
+The tool [jless](https://jless.io/releases.html) is a command line viewer of JSON and YAML files that, none-the-less, interacts well with the mouse (i.e. in a terminal emulator). 
+
+So here's how to use it as a Gnome Files action:
+
+```
+    , {
+        "type": "command",
+        "label": "View with jless",
+        "command_line": "gnome-terminal --title %f -- jless %f",
+        "min_items": 1,
+        "max_items": 1,
+        "mimetypes": [
+            "application/json",
+            "application/yaml",
+            "application/x-yaml"
+        ]
+    }
 ```

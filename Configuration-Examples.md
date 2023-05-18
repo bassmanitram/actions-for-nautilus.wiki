@@ -260,7 +260,7 @@ The pipeline is a little complex, but this shows how you make `gnome-terminal` e
     , {
         "type": "command",
         "label": "View with jless",
-        "command_line": "gnome-terminal -- sh -c 'unzip -p \"%f\" dataFile.txt | tail -n +2 | jless'",
+        "command_line": "gnome-terminal --title %f -- sh -c 'unzip -p \"%f\" dataFile.txt | tail -n +2 | jless'",
         "min_items": 1,
         "max_items": 1,
         "mimetypes": [
@@ -271,3 +271,5 @@ The pipeline is a little complex, but this shows how you make `gnome-terminal` e
         ]
     }
 ```
+
+And note that you CAN use this example and the previous example together unambiguously because, although they have the same label, they have mutually exclusive mimetype filters.

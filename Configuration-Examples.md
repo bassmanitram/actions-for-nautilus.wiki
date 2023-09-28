@@ -179,6 +179,7 @@ A shortcut through **Open as Administrator** followed by **Open in Terminal**:
         ]
     }
 ```
+There _is_ a slight "gotya" with this if you are using a Wayland-based distribution. The auth window will show but the terminal may not. The fix is to install the package `dbus-x11` - don't worry, it doesn't pull in anything that you won't already have.
 
 # A menu of hash sums for files
 

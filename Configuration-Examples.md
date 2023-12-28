@@ -122,6 +122,27 @@ To compare to a previously selected file (as with `meld` in the previous example
 
 Works with MTS files (Sony) and MOV files (Canon ?) which have H264 codec. Compression is ~ 10x. The `exiftool` command copies the tag of the recorded time stamp.
 
+# Compressing PDF files
+
+(Contributed by [@biokomiker](https://github.com/biokomiker))
+
+```
+    {
+        "type": "command",
+        "label": "compress pdf",
+        "command_line": "gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dNOPAUSE -dQUIET -dBATCH -dAutoRotatePages=/None  -dPDFSETTINGS=/ebook -r100 -sOutputFile=%w\"_compressed.pdf\"  %b",
+        "cwd": "%d",
+        "mimetypes": [
+            "application/pdf"
+        ],
+        "filetypes": [
+            "standard"
+        ]
+    },
+```
+
+(`-r` sets the resolution - `-rXxY` or, if as above with only one dimension, used for both dimensions. This has a strong effect on file size. Without `-r`, the file size is strongly affected by the `-dPDFSETTINGS=` setting (above this is `/ebook`) - if you set that to `-dPDFSETTINGS=/screen`, for example, you will get tiny pdfs with very low resolution).
+
 # Restoring one-to-many files and folders via **deja-dup**
 
 (Contributed by [@biokomiker](https://github.com/biokomiker))

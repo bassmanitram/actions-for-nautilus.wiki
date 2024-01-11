@@ -29,6 +29,8 @@ Well, here goes (albeit without the "template" feature, but that would actually 
     }
 ```
 
+This example can be generalized to any use-case where some user input is required before the target command is executed.
+
 # File comparison
 Another missing feature from at least POP OS is the old ability to execute the `meld` comparison tool on a multi-select, or save off a single selection and compare to it later.
 
